@@ -1,0 +1,8 @@
+name: bat_muc_cmah
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10
+  - miniprot
+  - gffread

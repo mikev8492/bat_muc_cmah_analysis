@@ -1,0 +1,102 @@
+# ---------------------------------------------------------------------------
+# NO DATA IN THIS REPOSITORY.
+#
+# Genomes, indexes, alignments and per-genome extraction files live on the
+# cluster under GENOME_DIR and WORK_DIR (see config/paths.sh). Commit the
+# PATH to the data, never the data.
+#
+# Before every commit: run `git status` and read it.
+# ---------------------------------------------------------------------------
+
+# sequences (query proteins in config/queries/ are allowed back in below)
+*.fa
+*.fna
+*.fasta
+*.faa
+*.fa.gz
+*.fna.gz
+*.fasta.gz
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.pod5
+*.fast5
+
+# annotation and alignments
+*.gtf
+*.gff
+*.gff3
+*.sam
+*.bam
+*.bai
+*.cram
+*.crai
+
+# indexes and databases
+*.mpi
+*.mmi
+*.fai
+*.lock
+# BLAST nucleotide databases
+*.nhr
+*.nin
+*.nsq
+*.nog
+*.nos
+*.not
+*.ntf
+*.nto
+*.ndb
+*.njs
+*.nsd
+*.nsi
+
+# generic large or binary
+*.h5
+*.npz
+*.pkl
+*.sqlite
+*.db
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# scratch and logs (logs/ is kept so Slurm can write to it)
+tmp/
+scratch/
+work/
+slurm-*.out
+logs/*
+!logs/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# editors and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*~
+*.swp
+
+# ---------------------------------------------------------------------------
+# Allowed through, deliberately: query proteins, figures, small tables.
+# If a table is over about 1 MB, summarize it instead of committing it.
+# ---------------------------------------------------------------------------
+!config/queries/*.faa
+!results/figures/**/*.png
+!results/figures/**/*.pdf
+!results/figures/**/*.svg
+!results/tables/**/*.csv
+!results/tables/**/*.tsv
