@@ -1,6 +1,6 @@
 # MUC2 and CMAH evolution across Chiroptera
 
-**Researcher:** Michael Villarreal · **Mentor:** Dr. Laurel Yohe · M.S. Bioinformatics, UNC Charlotte
+**Author:** Michael Villarreal · **Mentor:** Dr. Laurel Yohe · M.S. Bioinformatics, UNC Charlotte
 
 **Aim 1:** Across ~100 bat genome assemblies, is CMAH intact or pseudogenized,
 how conserved are the MUC2 domains, and does either track diet or lineage?
@@ -35,7 +35,8 @@ From the repo root on the cluster:
 
 ```
 bash scripts/run_pipeline.sh inventory
-bash scripts/run_pipeline.sh extract CMAH
+TASKS=1-2 bash scripts/run_pipeline.sh extract CMAH   # test on 2 genomes
+bash scripts/run_pipeline.sh retry CMAH               # then the rest
 bash scripts/run_pipeline.sh extract MUC2
 ```
 

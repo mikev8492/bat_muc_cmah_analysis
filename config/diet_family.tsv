@@ -1,1 +1,39 @@
-species	family	diet	source
+species	family	diet	source	notes
+Anoura_caudifer	Phyllostomidae	nectarivore	draft, verify
+Artibeus_intermedius	Phyllostomidae	frugivore	draft, verify
+Artibeus_jamaicensis	Phyllostomidae	frugivore	draft, verify
+Artibeus_lituratus	Phyllostomidae	frugivore	draft, verify
+Brachyphylla_cavernarum	Phyllostomidae	nectarivore	draft, verify	CHECK: nectar, pollen, fruit and insects; often classed omnivore
+Carollia_perspicillata	Phyllostomidae	frugivore	draft, verify
+Carollia_sowelli	Phyllostomidae	frugivore	draft, verify
+Centurio_senex	Phyllostomidae	frugivore	draft, verify
+Choeroniscus_minor	Phyllostomidae	nectarivore	draft, verify
+Dermanura_phaeotis	Phyllostomidae	frugivore	draft, verify
+Desmodus_rotundus	Phyllostomidae	sanguivore	draft, verify
+Ectophylla_alba	Phyllostomidae	frugivore	draft, verify
+Erophylla_bombifrons	Phyllostomidae	nectarivore	draft, verify	CHECK: mixes nectar, pollen and fruit; some sources say frugivore
+Gardnerycteris_keenani	Phyllostomidae	insectivore	draft, verify	formerly Mimon crenulatum group; may take small vertebrates
+Glossophaga_mutica	Phyllostomidae	nectarivore	draft, verify
+Glyphonycteris_daviesi	Phyllostomidae	insectivore	draft, verify
+Leptonycteris_yerbabuenae	Phyllostomidae	nectarivore	draft, verify
+Lionycteris_spurrelli	Phyllostomidae	nectarivore	draft, verify
+Lonchorhina_inusitata	Phyllostomidae	insectivore	draft, verify
+Lophostoma_evote	Phyllostomidae	insectivore	draft, verify
+Macrophyllum_macrophyllum	Phyllostomidae	insectivore	draft, verify
+Macrotus_californicus	Phyllostomidae	insectivore	draft, verify
+Macrotus_waterhousii	Phyllostomidae	insectivore	draft, verify
+Micronycteris_hirsuta	Phyllostomidae	insectivore	draft, verify
+Micronycteris_microtis	Phyllostomidae	insectivore	draft, verify
+Phyllostomus_discolor	Phyllostomidae	omnivore	draft, verify	CHECK: nectar, fruit and insects; some sources say nectarivore
+Phyllostomus_hastatus	Phyllostomidae	omnivore	draft, verify
+Platyrrhinus_guianensis	Phyllostomidae	frugivore	draft, verify
+Platyrrhinus_helleri	Phyllostomidae	frugivore	draft, verify
+Rhinophylla_pumilio	Phyllostomidae	frugivore	draft, verify
+Sturnira_hondurensis	Phyllostomidae	frugivore	draft, verify
+Sturnira_parvidens	Phyllostomidae	frugivore	draft, verify
+Tonatia_bakeri	Phyllostomidae	insectivore	draft, verify
+Trachops_cirrhosus	Phyllostomidae	carnivore	draft, verify	CHECK: known for eating frogs, but insects are a large part of the diet
+Trinycteris_nicefori	Phyllostomidae	insectivore	draft, verify
+Uroderma_convexum	Phyllostomidae	frugivore	draft, verify
+Vampyressa_thyone	Phyllostomidae	frugivore	draft, verify
+Vampyrum_spectrum	Phyllostomidae	carnivore	draft, verify

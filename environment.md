@@ -1,8 +1,5 @@
 # Environment
 
-Record the **exact version** of every tool used. `run_pipeline.sh` and
-`03_extract_gene.sh` print versions into each log; copy them here.
-
 ## Conda environment
 
 Created once, on the login node:

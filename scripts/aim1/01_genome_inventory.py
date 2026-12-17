@@ -3,6 +3,7 @@
 
 Genome files are named Genus_species_accession.fna (as genome_downloader
 writes them). Family and diet come from a curated table keyed by Genus_species.
+Species missing from that table are printed at the end, to add to it later.
 
 Usage: python3 01_genome_inventory.py GENOME_DIR DIET_TABLE OUTPUT_TSV
 """
@@ -100,11 +101,17 @@ def write_tsv(rows: list[dict], path: Path) -> None:
 
 def report(rows: list[dict], path: Path) -> None:
     species = {(r["genus"], r["species"]) for r in rows}
-    no_diet = sum(1 for r in rows if not r["diet"])
     repeats = sum(1 for r in rows if r["assemblies_for_species"] > 1)
     print(f"{len(rows)} genomes, {len(species)} species -> {path}")
-    print(f"{no_diet} genomes have no diet in the diet table")
     print(f"{repeats} genomes belong to a species with more than one assembly")
+
+
+def print_missing_diet(rows: list[dict]) -> None:
+    """List species with no diet yet, one Genus_species per line, to add to the diet table."""
+    missing = sorted({f"{r['genus']}_{r['species']}" for r in rows
+                      if r["species"] and not r["diet"]})
+    print(f"{len(missing)} species have no diet in the diet table:")
+    print("\n".join(missing))
 
 
 def main() -> None:
@@ -116,6 +123,7 @@ def main() -> None:
     check_unique_labels(rows)
     write_tsv(rows, args.output)
     report(rows, args.output)
+    print_missing_diet(rows)
 
 
 if __name__ == "__main__":
